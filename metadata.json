@@ -1,0 +1,4 @@
+{
+  "name": "crickscore-api",
+  "description": "CrickScore REST API migrated from Java Spring Boot to Node.js, Express, and TypeScript with JWT OTP authentication, team/player management, user profiles, and live match scoring."
+}
